@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/silver/
+data/gold/
+outputs/
+.DS_Store
+.idea/
+.vscode/
